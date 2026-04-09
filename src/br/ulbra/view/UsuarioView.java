@@ -124,6 +124,11 @@ public class UsuarioView extends javax.swing.JFrame {
                 return types [columnIndex];
             }
         });
+        tblUsuario.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tblUsuarioMouseClicked(evt);
+            }
+        });
         jScrollPane1.setViewportView(tblUsuario);
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
@@ -263,6 +268,16 @@ public class UsuarioView extends javax.swing.JFrame {
     private void txtIdActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_txtIdActionPerformed
+
+    private void tblUsuarioMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tblUsuarioMouseClicked
+        int linha = tblUsuario.getSelectedRow();
+
+        txtId.setText(tblUsuario.getValueAt(linha, 0).toString());
+        txtNome.setText(tblUsuario.getValueAt(linha, 1).toString());
+        txtEmail.setText(tblUsuario.getValueAt(linha, 2).toString());
+                                 
+
+    }//GEN-LAST:event_tblUsuarioMouseClicked
 
     /**
      * @param args the command line arguments
