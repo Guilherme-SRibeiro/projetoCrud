@@ -25,7 +25,7 @@ public class ProdutoDAOImpl implements ProdutoDAO {
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
-    }
+     }
 
     @Override
     public List<Produto> listar() {

@@ -9,4 +9,4 @@ public interface ProdutoDAO {
     Produto buscarPorId(Long id);
     void atualizar(Produto produto);
     void deletar(Long id);
-}
+ }

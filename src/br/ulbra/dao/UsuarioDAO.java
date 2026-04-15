@@ -11,4 +11,4 @@ public interface UsuarioDAO {
     Usuario buscarPorId(Long id);
     void atualizar(Usuario usuario);
     void deletar(Long id);
-}
+ }

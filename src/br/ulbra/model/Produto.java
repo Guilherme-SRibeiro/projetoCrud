@@ -21,7 +21,7 @@ public class Produto {
         this.preco = preco;
         this.categoria = categoria;
         this.ativo = ativo;
-    }
+     }
 
    
 

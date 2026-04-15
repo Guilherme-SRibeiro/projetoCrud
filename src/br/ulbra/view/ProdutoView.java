@@ -17,7 +17,7 @@ public class ProdutoView extends javax.swing.JFrame {
     public ProdutoView() {
         initComponents();
          listarTabela();
-    }
+     }
 
         public void listarTabela() {
         DefaultTableModel model = (DefaultTableModel) tblProduto.getModel();

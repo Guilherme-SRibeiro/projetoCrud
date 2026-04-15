@@ -13,7 +13,7 @@ public class UsuarioService {
 
     public UsuarioService(UsuarioDAO dao) {
         this.dao = dao;
-    }
+     }
 
     public void cadastrar(Usuario usuario) {
 

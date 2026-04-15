@@ -13,7 +13,7 @@ public class ProdutoController {
 
     public ProdutoController() {
         this.service = new ProdutoService(new ProdutoDAOImpl());
-    }
+     }
 
     public String cadastrar(String nome,String codigoBarra, Integer quantidade, Double preco, String categoria, Boolean ativo) {
         try {
