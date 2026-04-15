@@ -11,7 +11,7 @@ public class ClienteService {
 
     public ClienteService(ClienteDAO dao) {
         this.dao = dao;
-     }
+    }
 
     public void cadastrar(Cliente cliente) {
 

@@ -11,7 +11,7 @@ public class ProdutoService {
 
     public ProdutoService(ProdutoDAO dao) {
         this.dao = dao;
-     }
+    }
 
     public void cadastrar(Produto produto) {
 

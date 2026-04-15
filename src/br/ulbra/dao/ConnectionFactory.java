@@ -25,7 +25,7 @@ public class ConnectionFactory {
         } catch (Exception e) {
             throw new RuntimeException("Erro ao carregar propriedades");
         }
-     }
+    }
 
     public static Connection getConnection() {
         try {

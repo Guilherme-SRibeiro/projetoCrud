@@ -22,7 +22,7 @@ public class ClienteView extends javax.swing.JFrame {
         initComponents();
         listarTabela();
 
-     }
+    }
 
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents

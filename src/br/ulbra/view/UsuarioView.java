@@ -18,7 +18,7 @@ public class UsuarioView extends javax.swing.JFrame {
     public UsuarioView() {
         initComponents();
         listarTabela();
-     }
+    }
     
         public void listarTabela() {
 

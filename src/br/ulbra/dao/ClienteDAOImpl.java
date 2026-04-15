@@ -24,7 +24,7 @@ public class ClienteDAOImpl implements ClienteDAO {
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
-     }
+    }
 
     @Override
     public List<Cliente> listar() {

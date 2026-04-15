@@ -12,7 +12,7 @@ public class UsuarioController {
 
     public UsuarioController() {
         this.service = new UsuarioService(new UsuarioDAOImpl());
-     }
+    }
 
     public String cadastrar(String nome, String email) {
         try {
